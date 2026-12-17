@@ -267,7 +267,7 @@ graph LR
 [![Website](https://img.shields.io/badge/🌐_Visitar_Website-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://jtdesarrolloweb.com)
 [![Agendar Reunión](https://img.shields.io/badge/📅_Agendar_Reunión-25D366?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/jtdesarrolloweb)
 [![WhatsApp](https://img.shields.io/badge/💬_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/51919527812)
-[![Email](https://img.shields.io/badge/📧_Enviar_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contacto@jtdesarrolloweb.com)
+[![Email](https://img.shields.io/badge/📧_Enviar_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jtdesarrolloweb@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/company/jtdesarrolloweb)
 
 <br><br>
